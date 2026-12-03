@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Space+Grotesk:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Space+Grotesk:wght@300..700&display=swap');
+
+
+:root {
+    --font-ppal: space grotesk, sans-serif;
+    --font-sec: nunito, arial;
+    --bg-ppal:#2a66e8;
+    --bg-sec: #F3F6FC;
+    --titles: #7357D5;
+    --text:#344054;
+    --accent:#21D4C2;
+}
+
+body {
+    background-color: var(--accent);
+}
+
+/*títulos*/
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-ppal);
+    color: var(--titles);
+}
+
+h1{
+    font-size: 3rem;
+}
+
+h2{
+    font-size: 2.5rem;
+}
+
+h3{
+    font-size: 2rem;
+}
+
+h4{
+    font-size: 1.75rem;
+}
+
+/*párrafos y enlaces*/
+
+p, a {
+    font-family: var(--font-sec);
+    color: var(--bg-sec);
+    font-size: 2rem;
+}
+
+li{
+    font-family: var(--font-ppal);
+    color: var(--titles);
+    font-size: 1.5rem;
+}
+
+p{
+    font-size: 1.5rem;
+}
+
+a{
+    font-size: 1.25rem;
+}
+
+
+/*quitar el subrayado*/
+a { 
+    text-decoration: none;
+}
+
+/*quitar el punto del listado*/
+
+ul{
+    list-style: none;
+}
+
+footer .rrss {
+    width: 75px;
+    height: auto;
+}
+
+main img{
+    width: 75vw;
+    height: auto;
+}
+
+header img {
+    width:100px;
+    height: auto;
+}
